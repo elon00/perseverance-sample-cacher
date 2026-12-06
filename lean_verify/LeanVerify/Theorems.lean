@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms perseverance_sample_cacher_reentrancy_blocked
+#print axioms perseverance_sample_cacher_underpaid_rejected
+#print axioms perseverance_sample_cacher_zero_owner_rejected
+#print axioms perseverance_sample_cacher_mint_preserves_cap
+#print axioms perseverance_sample_cacher_mint_conserves_supply_diff
+end LeanVerify
